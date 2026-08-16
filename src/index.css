@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-base: 10 14 20;
+    --color-base-surface: 13 18 25;
+    --color-base-raised: 16 23 34;
+    --color-line: rgba(255, 255, 255, 0.08);
+    --color-ink: 245 247 250;
+    --color-ink-muted: 148 163 184;
+    --color-ink-faint: 100 116 139;
+    --color-accent: 45 212 191;
+    --color-accent-soft: 94 234 212;
+    --color-accent-dim: rgba(45, 212, 191, 0.12);
+    --color-accent-contrast: 10 14 20;
+
+    color-scheme: dark;
+  }
+
+  :root.light {
+    --color-base: 255 255 255;
+    --color-base-surface: 244 246 248;
+    --color-base-raised: 248 250 252;
+    --color-line: rgba(15, 23, 42, 0.1);
+    --color-ink: 15 23 42;
+    --color-ink-muted: 71 85 105;
+    --color-ink-faint: 100 116 139;
+    --color-accent: 15 118 110;
+    --color-accent-soft: 17 94 89;
+    --color-accent-dim: rgba(15, 118, 110, 0.1);
+    --color-accent-contrast: 255 255 255;
+
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-base text-ink font-body antialiased transition-colors duration-200;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+  }
+}

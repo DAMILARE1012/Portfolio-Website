@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme')
+          var theme = stored === 'dark' ? 'dark' : 'light'
+          if (theme === 'light') document.documentElement.classList.add('light')
+        } catch (e) {}
+      })()
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <!-- Primary SEO. Per-page title/description/canonical are set at runtime
+         by src/components/common/Seo.jsx (read by Google's JS-rendering crawler).
+         These stay as the fallback for any bot that doesn't execute JS. -->
+    <title>Damilare Emmanuel Olatunji | Research Associate (MLOps Engineer)</title>
+    <meta
+      name="description"
+      content="Damilare Emmanuel Olatunji is a Research Associate (MLOps Engineer) at Carnegie Mellon University Africa, building and deploying production AI/ML systems, GenAI pipelines, and cloud-native ML infrastructure."
+    />
+    <meta name="author" content="Damilare Emmanuel Olatunji" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://damilareolatunji.com/" />
+
+    <!-- Open Graph (LinkedIn, Slack, Facebook, iMessage, etc. — these do not
+         execute JS, so these tags must stay static and site-wide here). -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Damilare Emmanuel Olatunji" />
+    <meta property="og:title" content="Damilare Emmanuel Olatunji | Research Associate (MLOps Engineer)" />
+    <meta
+      property="og:description"
+      content="Building and deploying production AI/ML systems, GenAI pipelines, and cloud-native ML infrastructure at Carnegie Mellon University Africa."
+    />
+    <meta property="og:url" content="https://damilareolatunji.com/" />
+    <meta property="og:image" content="https://damilareolatunji.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Damilare Emmanuel Olatunji — Research Associate (MLOps Engineer)" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="profile:first_name" content="Damilare" />
+    <meta property="profile:last_name" content="Olatunji" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Damilare Emmanuel Olatunji | Research Associate (MLOps Engineer)" />
+    <meta
+      name="twitter:description"
+      content="Building and deploying production AI/ML systems, GenAI pipelines, and cloud-native ML infrastructure at Carnegie Mellon University Africa."
+    />
+    <meta name="twitter:image" content="https://damilareolatunji.com/og-image.png" />
+    <meta name="twitter:image:alt" content="Damilare Emmanuel Olatunji — Research Associate (MLOps Engineer)" />
+
+    <!-- Structured data: tells search engines this page is about a person -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Damilare Emmanuel Olatunji",
+        "url": "https://damilareolatunji.com/",
+        "image": "https://damilareolatunji.com/og-image.png",
+        "jobTitle": "Research Associate (MLOps Engineer)",
+        "description": "Machine Learning / MLOps Engineer building and deploying production AI/ML systems, GenAI pipelines, and cloud-native ML infrastructure.",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Carnegie Mellon University Africa"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Carnegie Mellon University"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kigali",
+          "addressCountry": "Rwanda"
+        },
+        "sameAs": ["https://github.com/DAMILARE1012", "https://www.linkedin.com/in/dolatunj"],
+        "knowsAbout": [
+          "Machine Learning",
+          "MLOps",
+          "Generative AI",
+          "Large Language Models",
+          "Cloud Infrastructure",
+          "AWS",
+          "Kubernetes"
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
